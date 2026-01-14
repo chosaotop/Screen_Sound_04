@@ -1,0 +1,14 @@
+C:\Users\David\source\repos\screensound04\screensound04\bin\Debug\net10.0\ScreenSound_04.exe
+C:\Users\David\source\repos\screensound04\screensound04\bin\Debug\net10.0\ScreenSound_04.deps.json
+C:\Users\David\source\repos\screensound04\screensound04\bin\Debug\net10.0\ScreenSound_04.runtimeconfig.json
+C:\Users\David\source\repos\screensound04\screensound04\bin\Debug\net10.0\ScreenSound_04.dll
+C:\Users\David\source\repos\screensound04\screensound04\bin\Debug\net10.0\ScreenSound_04.pdb
+C:\Users\David\source\repos\screensound04\screensound04\obj\Debug\net10.0\ScreenSound_04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\David\source\repos\screensound04\screensound04\obj\Debug\net10.0\ScreenSound_04.AssemblyInfoInputs.cache
+C:\Users\David\source\repos\screensound04\screensound04\obj\Debug\net10.0\ScreenSound_04.AssemblyInfo.cs
+C:\Users\David\source\repos\screensound04\screensound04\obj\Debug\net10.0\ScreenSound_04.csproj.CoreCompileInputs.cache
+C:\Users\David\source\repos\screensound04\screensound04\obj\Debug\net10.0\ScreenSound_04.dll
+C:\Users\David\source\repos\screensound04\screensound04\obj\Debug\net10.0\refint\ScreenSound_04.dll
+C:\Users\David\source\repos\screensound04\screensound04\obj\Debug\net10.0\ScreenSound_04.pdb
+C:\Users\David\source\repos\screensound04\screensound04\obj\Debug\net10.0\ScreenSound_04.genruntimeconfig.cache
+C:\Users\David\source\repos\screensound04\screensound04\obj\Debug\net10.0\ref\ScreenSound_04.dll
